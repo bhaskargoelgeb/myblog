@@ -1,0 +1,11 @@
+---
+layout: base
+title: Home
+---
+
+# Welcome to My Blog
+
+Here are some posts:
+
+- [Impossible Creatures Review](/posts/posts/2025/02/2025-02-05-impossible-creeatures-by-katherine-rundell-review/)
+- [The Weight of Shadows](/posts/posts/2025/01/2025-01-22-the-weight-of-shadows/)
